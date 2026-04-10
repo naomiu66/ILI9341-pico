@@ -1,4 +1,4 @@
-# ILI9341 Display Library for Raspberry Pi Pico
+# ILI9341 Display Library for Raspberry Pi Pico (In development)
 
 My simple C++ library for working with ILI9341 LCD on Raspberry Pi Pico(RP2040). 
 
